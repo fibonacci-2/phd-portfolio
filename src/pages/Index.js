@@ -6,7 +6,7 @@ import Main from '../layouts/Main';
 const Index = () => (
   <Main
     description={
-      "Michael D'Angelo's personal website. New York based Stanford ICME graduate, "
+      "Saad Mankarious's personal website. New York based Stanford ICME graduate, "
       + 'VP of Engineering at Smile Identity, co-founder of Arthena and Matroid, and YC Alumni.'
     }
   >
@@ -14,7 +14,7 @@ const Index = () => (
       <header>
         <div className="title">
           <h2>
-            <Link to="/">About this site</Link>
+            <Link to="/">About Saad</Link>
           </h2>
           <p>
             A beautiful, responsive, statically-generated, react application
