@@ -16,11 +16,6 @@ const SideBar = () => (
         <p>
           <a href="mailto:michael@mldangelo.com">saadm@gwu.edu</a>
         </p>
-      </header>
-    </section>
-
-    <section className="blurb">
-      <h2>About</h2>
       <p>
         Hi, I&apos;m Saad. I am a PhD student at{' '}
         <a href="https://engineering.gwu.edu/">George Washington, DC.</a>
@@ -28,26 +23,9 @@ const SideBar = () => (
         co-founder and CTO of <a href="https://arthena.com">Arthena</a>, and
         co-founded <a href="https://matroid.com">Matroid</a>. */}
       </p>
-      {/* <ul className="actions">
-        <li>
-          {!window.location.pathname.includes('/resume') ? (
-            <Link to="/resume" className="button">
-              Learn More
-            </Link>
-          ) : (
-            <Link to="/about" className="button">
-              About Me
-            </Link>
-          )}
-        </li>
-      </ul> */}
-    </section>
-
-    <section id="footer">
       <ContactIcons />
-      <p className="copyright">
-        Saad Mankarious <Link to="/">saad-mankarious.com</Link>.
-      </p>
+
+      </header>
     </section>
   </section>
 );

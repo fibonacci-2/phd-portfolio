@@ -14,7 +14,7 @@ const Index = () => (
       <header>
         <div className="title">
           <h2>
-            <Link to="/">About Saad</Link>
+            <Link to="/">Welcome!</Link>
           </h2>
           <p>
             I am a PhD student at Geroge Washingto University, supervised by Professor{' '}
@@ -33,9 +33,7 @@ const Index = () => (
       </p>
       <p>
         Learn more {' '}
-        <Link to="/about">about me</Link>, or you can check out my{' '}
-        <Link to="/resume">resume</Link>, <Link to="/projects">projects</Link>,{' '}
-        view <Link to="/stats">site statistics</Link>, or{' '}
+        <Link to="/about">about me</Link>, or you can view <Link to="/stats">site statistics</Link>, or{' '}
         <Link to="/contact">contact</Link> me.
       </p>
       <p>
