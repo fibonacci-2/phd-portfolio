@@ -22,8 +22,8 @@ const SideBar = () => (
     <section className="blurb">
       <h2>About</h2>
       <p>
-        Hi, I&apos;m Saad. I am a{' '}
-        <a href="https://icme.stanford.edu/">George Washington SEAS PhD Candidate, DC.</a>
+        Hi, I&apos;m Saad. I am a PhD student at{' '}
+        <a href="https://engineering.gwu.edu/">George Washington, DC.</a>
         {/* Previously, I was VP of Engineering at <a href="https://usesmileid.com">SmileID</a>,
         co-founder and CTO of <a href="https://arthena.com">Arthena</a>, and
         co-founded <a href="https://matroid.com">Matroid</a>. */}

@@ -17,14 +17,22 @@ const Index = () => (
             <Link to="/">About Saad</Link>
           </h2>
           <p>
-            A beautiful, responsive, statically-generated, react application
-            written with modern Javascript.
+            I am a PhD student at Geroge Washingto University, supervised by Professor{' '}
+            <a href="https://www.linkedin.com/in/ayahzirikly/">Ayah Zirikly</a>. I am intrested in developing human-centered AI applications.
           </p>
         </div>
       </header>
       <p>
         {' '}
-        Welcome to my website. Please feel free to read more{' '}
+            I am currently conducting research on leveraging social media data to detect signs of
+            mental illness using large language models (LLMs) and pretrained language models (PLMs).
+            My work also focuses on improving the generalizability of these models across underrepresented demographic
+            groups, particularly with respect to race, language, and gender, by addressing both dataset imbalances and inherent model biases.
+
+        {/* I am also exploring Agentic AI and AI Safety {' '} */}
+      </p>
+      <p>
+        Learn more {' '}
         <Link to="/about">about me</Link>, or you can check out my{' '}
         <Link to="/resume">resume</Link>, <Link to="/projects">projects</Link>,{' '}
         view <Link to="/stats">site statistics</Link>, or{' '}

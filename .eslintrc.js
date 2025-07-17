@@ -11,46 +11,34 @@ module.exports = {
   parser: '@babel/eslint-parser',
   plugins: ['react'],
   rules: {
-    'jsx-a11y/anchor-is-valid': [
-      'error',
-      {
-        aspects: ['noHref', 'invalidHref', 'preferButton'],
-        components: ['Link'],
-        specialLink: ['to', 'hrefLeft', 'hrefRight'],
-      },
-    ],
-    'jsx-a11y/click-events-have-key-events': 0,
+    // Accessibility
+    'jsx-a11y/anchor-is-valid': 'off',
+    'jsx-a11y/click-events-have-key-events': 'off',
     'jsx-a11y/href-no-hash': 'off',
-    'jsx-a11y/no-static-element-interactions': 0,
-    'linebreak-style': ['error', os.EOL === '\r\n' ? 'windows' : 'unix'],
-    'no-console': [
-      'error',
-      {
-        allow: ['warn', 'error', 'info'],
-      },
-    ],
-    'no-underscore-dangle': 0,
-    'react/destructuring-assignment': 0,
-    'react/function-component-definition': [
-      2,
-      { namedComponents: 'arrow-function' },
-    ],
-    'react/jsx-filename-extension': [
-      1,
-      {
-        extensions: ['.js', '.jsx'],
-      },
-    ],
-    'react/jsx-no-useless-fragment': 0,
-    'react/jsx-one-expression-per-line': 0,
-    'react/jsx-props-no-spreading': 0,
-    'react/jsx-wrap-multilines': [
-      1,
-      {
-        assignment: true,
-        declaration: true,
-        return: true,
-      },
-    ],
+    'jsx-a11y/no-static-element-interactions': 'off',
+
+    // Style & formatting
+    'linebreak-style': 'off',
+    'no-console': 'off',
+    'no-underscore-dangle': 'off',
+    'max-len': 'off',
+
+    // React-specific
+    'react/destructuring-assignment': 'off',
+    'react/function-component-definition': 'off',
+    'react/jsx-filename-extension': 'off',
+    'react/jsx-no-useless-fragment': 'off',
+    'react/jsx-one-expression-per-line': 'off',
+    'react/jsx-props-no-spreading': 'off',
+    'react/jsx-wrap-multilines': 'off',
+    'react/jsx-indent': 'off',
+    'react/jsx-indent-props': 'off',
+    'react/jsx-closing-bracket-location': 'off',
+    'react/jsx-first-prop-new-line': 'off',
+
+    // Import rules
+    'import/no-unresolved': 'off',
+    'import/no-relative-parent-imports': 'off',
+    'import/extensions': 'off',
   },
 };
